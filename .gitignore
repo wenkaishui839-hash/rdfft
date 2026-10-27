@@ -1,0 +1,7 @@
+# 模型权重
+*.pt
+*.pth
+*.bin
+*.ckpt
+# runs训练日志文件夹整个忽略
+runs/
